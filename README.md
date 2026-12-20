@@ -1,7 +1,7 @@
 # fastapi-rest
 
 [![image](https://img.shields.io/pypi/v/fastapi-rest.svg?style=flat)](https://pypi.python.org/pypi/fastapi-rest)
-[![image](https://img.shields.io/github/license/long2ice/fastapi-rest)](https://github.com/long2ice/fastapi-rest)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/long2ice/fastapi-rest/blob/master/LICENSE)
 [![image](https://github.com/long2ice/fastapi-rest/workflows/pypi/badge.svg)](https://github.com/long2ice/fastapi-rest/actions?query=workflow:pypi)
 [![image](https://github.com/long2ice/fastapi-rest/workflows/ci/badge.svg)](https://github.com/long2ice/fastapi-rest/actions?query=workflow:ci)
 
@@ -92,4 +92,4 @@ You can see the examples [here](./examples).
 
 ## License
 
-This project is licensed under the [Apache2.0](https://github.com/long2ice/fastapi-rest/blob/master/LICENSE) License.
+This project is licensed under the [MITNC-1.0](https://github.com/long2ice/fastapi-rest/blob/master/LICENSE) License.
